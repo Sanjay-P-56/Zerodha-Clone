@@ -6,7 +6,7 @@ const Positions = () => {
   const [allPositions, setAllPositions] = useState([]);
 
   useEffect(() => {
-    axios.get("http://localhost:5000/allPositions").then((res) => {
+    axios.get("https://backend-5ew5.onrender.com").then((res) => {
       setAllPositions(res.data);
     });
   }, []);

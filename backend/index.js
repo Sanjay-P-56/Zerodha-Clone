@@ -2,10 +2,12 @@ require('dotenv').config();
 const express = require('express');
 const mongoose = require('mongoose');
 const bodyParser = require('body-parser');
-const cors = require('cors');
+const cors = require("cors");
+app.use(cors({ origin: " https://backend-5ew5.onrender.com" }));
 const HoldingsModel = require('./HoldingsModel');
 const PositionsModel = require('./PositionsModel');
 const OrdersModel = require('./OrdersModel');
+
 
 const PORT = process.env.PORT || 5000;
 const uri = process.env.MONGO_URL;
